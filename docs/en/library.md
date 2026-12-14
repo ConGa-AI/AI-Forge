@@ -17,6 +17,8 @@
 
 The sidebar is **Data library**. Pick a dataset on the left, import files, then inspect them as a **file list**.
 
+If a dataset cannot be created yet, the page lists the vector database, document processing, and the vectorizing check. The title names only the open step.
+
 ## Create a dataset
 
 Type a name under **New dataset**, click **Create**. Width comes from the vectorizing service on the channel; there is no field to edit. The red **Delete** button removes the whole dataset.
@@ -38,6 +40,8 @@ Click a row to open **Document contents**. Search passages, then read **Searchab
 **Delete document** removes every passage of that file from the dataset. Other files stay.
 
 Then enable **Local library** on [MCP](mcp.md), apply, and ask from [Agents](agents.md).
+
+You can also ask an assistant to import for you, e.g. "import the manuals folder into the Manuals dataset". Files it imports show up here after you switch screens once.
 
 <div align="center">
 

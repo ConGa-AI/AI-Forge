@@ -43,7 +43,7 @@ Open **Agents**, pick an assistant, click **Add folder**, then click the folder 
 
 ## 6. (Optional) MCP and the data library
 
-After the key works, open **MCP**. **Local library** can be turned on immediately. For a local browser, download **Browser control** (labelled **Browser Use MCP**), enable it, then click **Apply to agents**. The next launch picks it up. Details: [MCP](mcp.md).
+After the key works, open **MCP**. **Local library** (search, read files directly, look at images, import when asked) can be turned on immediately, and the built-in **Web pages** reader is already on. For a local browser, download **Browser control** (labelled **Browser Use MCP**), enable it, then click **Apply to agents**. The next launch picks it up. Details: [MCP](mcp.md).
 
 Import files from [Data setup](data.md) then [Data library](library.md).
 

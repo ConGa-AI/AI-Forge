@@ -39,7 +39,7 @@ With screenshots: [Docs site · AI Forge](https://conga-ai.github.io/docs/AI-For
 | See whether you can start working | Status |
 | Authorize this computer, connect, paste your service key | Connection |
 | Install and launch OpenCode, Claude Code, Codex, Grok Build, Hermes Agent, or Pi | Agents |
-| Write the local library, browser control, and channel tools into assistant settings | MCP |
+| Write the local library, web pages, browser control, and channel tools into assistant settings | MCP |
 | Install the vector database and choose file formats | Data setup |
 | Create datasets, import files, inspect or delete a document | Data library |
 

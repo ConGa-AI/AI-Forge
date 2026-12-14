@@ -25,6 +25,10 @@
 
 **Clicking a folder does not open a new window.** Confirm you are connected, the assistant shows **Installed**, and a project folder is selected. Try **Launch**.
 
+**Can an assistant read a PDF or add files to a dataset itself?** Yes. Turn on **Local library** in [MCP](mcp.md), apply, and relaunch the assistant. "Read spec.pdf" only reads; "import the docs folder into Manuals" stores it so it is searchable later. Formats depend on [Data setup](data.md). Assistants import or delete only when you ask.
+
+**An assistant imported files but Data library does not show them.** Switch to another screen and back; the list refreshes.
+
 **Does removing a project from the list delete my files?** No. Trash only removes the shortcut.
 
 **What does Remove on an agent card delete?** Only that assistant’s downloaded program and settings this app wrote. Projects and other assistants stay.

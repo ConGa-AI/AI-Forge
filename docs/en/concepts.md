@@ -48,7 +48,7 @@ A dataset is a named box of imported files. An agent opens in a **new window** i
 
 **Remove** on an agent card deletes that assistant’s downloaded program and settings this app wrote. It does not delete your project, the app config, or other assistants.
 
-**MCP** writes tools into assistant configs: **Local library**, optional **Browser control** (Browser Use MCP), and channel services allowed by your key. **Apply to agents** takes effect on the **next** launch.
+**MCP** writes tools into assistant configs: **Local library** (search imported documents, read PDF and Office files directly, look at images, and import files when you ask), built-in **Web pages**, optional **Browser control** (Browser Use MCP), and channel services allowed by your key. **Apply to agents** takes effect on the **next** launch.
 
 <div align="center">
 

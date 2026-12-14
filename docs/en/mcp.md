@@ -24,7 +24,24 @@ This screen detects MCP servers this key can use on the channel, then writes loc
 
 ## Local library
 
-Tagged **Local**. Search documents imported on this computer. Assistants can use it after the vector database is ready and files exist in [Data library](library.md). Toggle it, then apply.
+Tagged **Local**. Toggle it, then apply. With it on, an assistant can:
+
+| What | Details |
+|---|---|
+| Search imported documents | Works once the vector database is ready and files exist in [Data library](library.md). Answers cite the document and page or section |
+| Read files directly | Turns PDF, Word, PowerPoint, Excel, CSV and circuit-board files in the project into text, **without** storing them. Which formats work depends on the modules in [Data setup](data.md) |
+| Look at images | Describes screenshots, diagrams, charts and photos, and transcribes the text in them |
+| Import and tidy up | **When you ask**, the assistant can import files or whole folders into a dataset, or delete one document |
+
+- Ask in plain words, e.g. "read pages 3–5 of spec.pdf" or "import the docs folder into the Product manuals dataset".
+- Folder imports take installed formats only; hidden, build-output and dependency folders are skipped.
+- Imports run in the background and the assistant reports progress on large batches. Closing the assistant stops an unfinished import; importing again skips files that already finished.
+- Files an assistant imported appear in [Data library](library.md) after you switch screens once.
+- A long PDF can take a few minutes the first time it is read.
+
+## Web pages
+
+Tagged **Local**. Built in and on by default; no download or key needed. With it on, an assistant can read public web pages as text and list a page's links to read further. To keep assistants off outside pages, turn it off and apply.
 
 ## Optional local tools: Browser control
 

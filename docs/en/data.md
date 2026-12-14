@@ -15,13 +15,17 @@
 
 ![Data setup](../assets/data.png)
 
-Two things: the **Vector database** on this computer, and **which file types** it can read.
+Three things: the **Vector database** on this computer, **document processing**, and **which file types** it can read.
 
 ## Vector database
 
 Click **Install & start** if it is not ready. When it is **ready**, go to [Data library](library.md).
 
-The trash control is **Remove**. The confirmation says the install **and every dataset on this computer** will be deleted. That cannot be undone.
+The trash control is **Remove**. The confirmation says the vector database, document processing, and every dataset on this computer will be deleted. That cannot be undone.
+
+## Document processing
+
+Installed and removed with the vector database. If the database is already installed and document processing is missing, opening this screen starts that install. The library then says which of the two is still missing.
 
 If you skip install, assistants still launch, but you cannot import files.
 
